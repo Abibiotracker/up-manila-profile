@@ -4,7 +4,15 @@ import type { ReactNode } from "react";
 
 import profilePhoto from "@/assets/abegail-pancho-profile.jpg.asset.json";
 import casLogo from "@/assets/cas-up-manila-logo.png.asset.json";
-import { education, experience, profile, reference, skills } from "@/data/cv";
+import {
+  education,
+  experience,
+  profile,
+  recognition,
+  reference,
+  research,
+  skills,
+} from "@/data/cv";
 
 const title = "Abegail S. Pancho — Curriculum Vitae";
 const description =
@@ -27,6 +35,8 @@ export const Route = createFileRoute("/")({
 const sections = [
   { id: "summary", label: "Summary" },
   { id: "education", label: "Education" },
+  { id: "research", label: "Research" },
+  { id: "recognition", label: "Recognition" },
   { id: "experience", label: "Experience" },
   { id: "skills", label: "Skills" },
   { id: "reference", label: "Reference" },
@@ -172,6 +182,38 @@ function Index() {
                     </span>
                   </p>
                 ) : null}
+              </li>
+            ))}
+          </ol>
+        </Section>
+
+        <Section id="research" label="Research & Academic Work">
+          <ol className="space-y-10">
+            {research.map((r) => (
+              <li key={r.title}>
+                <p className="text-xs font-semibold tracking-[0.18em] text-forest uppercase">
+                  {r.label}
+                </p>
+                <h3 className="mt-2 font-display text-2xl font-semibold text-balance">{r.title}</h3>
+                <p className="mt-3 leading-relaxed text-muted-foreground">{r.description}</p>
+              </li>
+            ))}
+          </ol>
+        </Section>
+
+        <Section id="recognition" label="Recognition & Presentations">
+          <ol className="space-y-10">
+            {recognition.map((r) => (
+              <li key={r.title} className="rounded-lg border border-forest/30 bg-forest/8 p-6">
+                <p className="text-xs font-semibold tracking-[0.18em] text-forest uppercase">
+                  {r.label}
+                </p>
+                <h3 className="mt-2 flex items-start gap-2.5 font-display text-2xl font-semibold">
+                  <Award className="mt-1.5 size-5 shrink-0 text-forest" aria-hidden />
+                  {r.title}
+                </h3>
+                <p className="mt-1 font-medium text-primary">{r.event}</p>
+                <p className="mt-3 leading-relaxed text-muted-foreground">{r.description}</p>
               </li>
             ))}
           </ol>

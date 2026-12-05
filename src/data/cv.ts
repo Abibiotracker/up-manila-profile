@@ -32,6 +32,32 @@ export const education = [
   },
 ];
 
+export const research = [
+  {
+    label: "Graduate Thesis · Ongoing",
+    title:
+      "Automated Detection of Leukemia from Peripheral Blood Smear Images Using Deep Learning",
+    description:
+      "Graduate research exploring deep learning methods for classifying peripheral blood smear images. The work investigates convolutional neural network architectures, model evaluation, and explainability approaches such as Grad-CAM, with a focus on the potential role of AI-assisted image analysis in accessible cancer screening. This is a research-stage image-classification study, not a clinically validated diagnostic system.",
+  },
+  {
+    label: "Research Interest",
+    title: "Computational Health Research & Liquid Biopsy",
+    description:
+      "Exploring potential future research directions involving plasma cell-free DNA and 5-hydroxymethylcytosine (5hmC) profiling. This is a prospective research interest and is distinct from the current peripheral blood smear image-classification thesis.",
+  },
+];
+
+export const recognition = [
+  {
+    label: "November 2026 · Perth, Australia",
+    title: "Best Student Poster Award",
+    event: "Human Cell Atlas Asia 2026",
+    description:
+      "Recognized for a student poster presentation on deep learning-based automated detection of leukemia from peripheral blood smear images.",
+  },
+];
+
 export const experience = [
   {
     company: "Olly Olly",
